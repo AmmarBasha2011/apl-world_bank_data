@@ -1,20 +1,20 @@
 {
-  "name": "world_bank_data",
-  "package": "world-bank-data",
-  "version": "1.0.0",
-  "title": "مكتبة world_bank_data — مكتبة world_bank_data للغة APL للغة APL",
-  "description": "مكتبة world_bank_data للغة APL. كلمات عربية للغة APL تلف حزمة world_bank_data.",
-  "entry": "world_bank_data_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "world-bank-data"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "world_bank_data"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-world_bank_data"
+ "name": "world_bank_data",
+ "package": "world-bank-data",
+ "version": "1.0.0",
+ "title": "مكتبة world_bank_data للغة APL",
+ "description": "مكتبة world_bank_data للغة APL. كلمات عربية للغة APL تلف حزمة world_bank_data.",
+ "entry": "world_bank_data_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "world-bank-data"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "world_bank_data"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-world_bank_data"
 }
